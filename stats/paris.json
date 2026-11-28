@@ -1,5 +1,5 @@
 {
-"maj": "24/11/2026 à 11:32",
+"maj": "28/11/2026 à 22:43",
 "paris": [
 ["2026-11-15T13:00", "f", "Ligue des nations", "Belgique", "Italie", "Italie", 3, 5, "m", "p"],
 ["2026-11-15T13:00", "f", "Ligue des nations", "Belgique", "Italie", "Pio Esposito Décisif", 2.25, 5, "m", "g"],
@@ -55,6 +55,16 @@
 ["2026-11-24T18:45", "f", "Ligue des Champions", "Galatasaray", "Aston Villa", "Galatasaray plus de 1,5 but", 1.84, 5, "m", "a"],
 ["2026-11-24T21:00", "f", "Ligue des Champions", "Como", "AEK Athènes", "Nico Paz buteur", 2, 5, "m", "a"],
 ["2026-11-24T21:00", "f", "Ligue des Champions", "Leipzig", "Lens", "Gruda au moins 1 passe décisive", 3, 5, "m", "a"],
-["2026-11-24T21:00", "f", "Ligue des Champions", "Feyenoord", "Porto", "Borja Sainz buteur ou passeur", 2.2, 5, "m", "a"]
+["2026-11-24T21:00", "f", "Ligue des Champions", "Feyenoord", "Porto", "Borja Sainz buteur ou passeur", 2.2, 5, "m", "a"],
+["2026-11-28T14:00", "f", "Liga", "Betis", "Rayo Vallecano", "Victoire Betis", 1.52, 5, "m", "p"],
+["2026-11-28T16:00", "f", "Premier League", "Manchester United", "Brentford", "Les deux équipes marquent", 1.4, 5, "m", "p"],
+["2026-11-28T16:00", "f", "Premier League", "Leeds", "Coventry", "Victoire Leeds", 1.4, 5, "m", "g"],
+["2026-11-28T16:15", "f", "Liga", "Málaga", "Athletic Bilbao", "Victoire Athletic", 1.64, 5, "m", "g"],
+["2026-11-28T17:15", "f", "Ligue 1", "Angers", "Lens", "Victoire Lens", 1.6, 5, "m", "g"],
+["2026-11-28T18:00", "f", "Serie A", "Torino", "Lazio", "Victoire Lazio", 2, 5, "m", "g"],
+["2026-11-28T18:30", "f", "Liga", "Elche", "Atlético Madrid", "Victoire Atlético", 1.43, 5, "m", "g"],
+["2026-11-28T18:30", "f", "Liga", "Elche", "Atlético Madrid", "Julián Álvarez buteur", 2, 5, "m", "g"],
+["2026-11-28T20:45", "f", "Ligue 1", "Nice", "Troyes", "Victoire Nice", 1.68, 5, "m", "g"],
+["2026-11-28T20:45", "f", "Ligue 1", "Le Mans", "Lille", "Victoire Lille", 1.96, 5, "m", "p"]
 ]
 }
