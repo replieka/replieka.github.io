@@ -1,5 +1,5 @@
 {
-"maj": "29/11/2026 à 17:23",
+"maj": "29/11/2026 à 17:25",
 "paris": [
 ["2026-11-15T13:00", "f", "Ligue des nations", "Belgique", "Italie", "Italie", 3, 5, "m", "p"],
 ["2026-11-15T13:00", "f", "Ligue des nations", "Belgique", "Italie", "Pio Esposito Décisif", 2.25, 5, "m", "g"],
@@ -65,10 +65,10 @@
 ["2026-11-28T18:30", "f", "Liga", "Elche", "Atlético Madrid", "Julián Álvarez buteur", 2, 5, "m", "g"],
 ["2026-11-28T20:45", "f", "Ligue 1", "Nice", "Troyes", "Victoire Nice", 1.68, 5, "m", "g"],
 ["2026-11-28T20:45", "f", "Ligue 1", "Le Mans", "Lille", "Victoire Lille", 1.96, 5, "m", "p"],
-["2026-11-29T13:00", "f", "Premier League", "Everton", "Liverpool", "Liverpool mène de 2 buts ou gagne", 1.64, 5, "m", "a"],
-["2026-11-29T15:00", "f", "Ligue 1", "Auxerre", "Marseille", "Marseille mène de 2 buts ou gagne", 1.9, 5, "m", "a"],
-["2026-11-29T15:05", "f", "Premier League", "Brighton", "Newcastle", "Brighton mène de 2 buts ou gagne", 1.5, 5, "m", "a"],
-["2026-11-29T15:05", "f", "Premier League", "Fulham", "Bournemouth", "Bournemouth mène de 2 buts ou gagne", 2.3, 5, "m", "a"],
-["2026-11-29T15:30", "f", "Bundesliga", "Fribourg", "Leipzig", "Leipzig mène de 2 buts ou gagne", 2.2, 5, "m", "a"]
+["2026-11-29T13:00", "f", "Premier League", "Everton", "Liverpool", "Liverpool mène de 2 buts ou gagne", 1.64, 5, "m", "p"],
+["2026-11-29T15:00", "f", "Ligue 1", "Auxerre", "Marseille", "Marseille mène de 2 buts ou gagne", 1.9, 5, "m", "g"],
+["2026-11-29T15:05", "f", "Premier League", "Brighton", "Newcastle", "Brighton mène de 2 buts ou gagne", 1.5, 5, "m", "p"],
+["2026-11-29T15:05", "f", "Premier League", "Fulham", "Bournemouth", "Bournemouth mène de 2 buts ou gagne", 2.3, 5, "m", "g"],
+["2026-11-29T15:30", "f", "Bundesliga", "Fribourg", "Leipzig", "Leipzig mène de 2 buts ou gagne", 2.2, 5, "m", "p"]
 ]
 }
